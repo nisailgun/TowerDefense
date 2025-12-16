@@ -1,0 +1,11 @@
+# Visual Studio cache
+.vs/
+
+# User specific files
+*.vcxproj.user
+*.suo
+
+# Build outputs
+x64/
+Debug/
+Release/
